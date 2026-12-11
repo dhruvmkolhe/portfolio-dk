@@ -2,10 +2,6 @@
 
 A interactive portfolio website built with **React 19**, **TypeScript**, **Vite 7**, and **Tailwind CSS v4**. Showcases machine-learning platforms, AI contract auditors, ERP/CRM systems, healthcare credentials, and browser-based games.
 
-## Live Demo
-
-- [Portfolio Site](https://dhruv-kolhe-portfolio.vercel.app)
-
 ## Tech Stack
 
 - **React 19** + **TypeScript** + **Vite 7**
