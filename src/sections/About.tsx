@@ -11,7 +11,7 @@ const FACTS = [
 ]
 
 const STATEMENT =
-  'I build things, solve problems, and find ways to make technology work better for people. Curious about how things work, particular about how they feel, and always looking for a better way to bring ideas to life.'
+  'I build things that make technology work better for people. Curious about how things work, particular about how they feel.'
 
 export default function About() {
   const root = useRef<HTMLElement>(null)
