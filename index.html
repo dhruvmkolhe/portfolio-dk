@@ -3,67 +3,157 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- Primary SEO -->
     <title>Dhruv Kolhe — Designing What's Next · Computer Science Portfolio</title>
-    <meta name="description" content="Dhruv Kolhe — B.Tech Computer Science Engineering student (class of 2027) building machine-learning systems, AI tools and considered digital experiences. Selected work: PredictIQ and TermSight." />
+    <meta name="description" content="Dhruv Kolhe — B.Tech Computer Science Engineering student (class of 2027) building machine-learning systems, AI tools and considered digital experiences. Selected work: PredictIQ, TermSight, MediShare, Wicket & Willow." />
     <meta name="author" content="Dhruv Kolhe" />
+    <link rel="canonical" href="https://portfolio-dk.davpatal.workers.dev/" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <link rel="llms.txt" href="/llms.txt" />
     <meta name="theme-color" content="#10151D" />
+
+    <!-- Google & Bing Bots -->
+    <meta name="googlebot" content="index, follow, max-snippet:120, max-image-preview:large" />
+    <meta name="bingbot" content="index, follow, max-snippet:120, max-image-preview:large" />
+
+    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Dhruv Kolhe — Designing What's Next" />
     <meta property="og:description" content="Computer Science student exploring the intersection of technology, thoughtful design and digital experiences." />
-    <meta property="og:image" content="/art/hero-sky.webp" />
+    <meta property="og:url" content="https://portfolio-dk.davpatal.workers.dev/" />
+    <meta property="og:image" content="/art/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="Dhruv Kolhe Portfolio" />
+
+    <!-- Twitter/X Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dhruv Kolhe — Designing What's Next" />
+    <meta name="twitter:description" content="Computer Science student exploring the intersection of technology, thoughtful design and digital experiences." />
+    <meta name="twitter:url" content="https://portfolio-dk.davpatal.workers.dev/" />
+    <meta name="twitter:image" content="/art/twitter-image.png" />
     <meta name="twitter:creator" content="@DhruvKolhe" />
+    <meta name="twitter:data1" content="Live: https://portfolio-dk.davpatal.workers.dev/" />
+    <meta name="twitter:data2" content="GitHub: https://github.com/dhruvmkolhe" />
+
+    <!-- favicon & preconnect -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="preload" as="image" href="/art/hero-sky.webp" />
     <link rel="preload" as="image" href="/art/hero-fg.webp" />
-    <script>
-      (function () {
-        try {
-          var s = localStorage.getItem('dk-theme');
-          var t = s || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-          document.documentElement.setAttribute('data-theme', t);
-        } catch (e) {}
-      })();
-    </script>
+
+    <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Dhruv Kolhe",
-        "jobTitle": "B.Tech Computer Science Engineering student",
-        "address": { "@type": "PostalAddress", "addressLocality": "Vadodara", "addressRegion": "Gujarat", "addressCountry": "IN" },
-        "sameAs": ["https://github.com/dhruvmkolhe", "https://www.linkedin.com/in/dhruv-kolhe-409706303/", "https://x.com/DhruvKolhe"]
-      }
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://portfolio-dk.davpatal.workers.dev/",
+          "url": "https://portfolio-dk.davpatal.workers.dev/",
+          "name": "Dhruv Kolhe — Design Portfolio",
+          "description": "Computer Science student exploring the intersection of technology, thoughtful design and digital experiences.",
+          "publisher": "@id: #person",
+          "potentialAction": [{
+            "@type": "SearchAction",
+            "target": "https://portfolio-dk.davpatal.workers.dev/?s={search_term}",
+            "query-input": "required name=search_term"
+          }],
+          "inLanguage": "en-IN"
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://portfolio-dk.davpatal.workers.dev/#profile",
+          "url": "https://portfolio-dk.davpatal.workers.dev/",
+          "name": "Dhruv Kolhe — Design Portfolio",
+          "description": "Computer Science student exploring the intersection of technology, thoughtful design and digital experiences."
+        },
+        {
+          "@type": "Person",
+          "@id": "https://portfolio-dk.davpatal.workers.dev/#person",
+          "name": "Dhruv Kolhe",
+          "jobTitle": "B.Tech Computer Science Engineering student",
+          "address": {"@type": "PostalAddress", "addressLocality": "Vadodara", "addressRegion": "Gujarat", "addressCountry": "IN"},
+          "alumniOf": {"@type": "EducationalOrganization", "name": "Parul University"},
+          "sameAs": [
+            "https://github.com/dhruvmkolhe",
+            "https://www.linkedin.com/in/dhruv-kolhe-409706303/",
+            "https://x.com/DhruvKolhe"
+          ],
+          "knowsAbout": [
+            "Machine Learning", "Artificial Intelligence", "React", "TypeScript", "Tailwind CSS",
+            "Node.js", "Python", "PostgreSQL", "MongoDB", "Docker", "Git", "Vite",
+            "Framer Motion", "Three.js", "RAG pipelines", "LLM APIs"
+          ]
+        }
+      ]
+    }
     </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://portfolio-dk.davpatal.workers.dev/"
+      }]
+    }
+    </script>
+
     <script data-arena-recording="true">(function(){
-"use strict";
-var SK="__arena_rec",RRWEB_CDN="https://cdn.jsdelivr.net/npm/rrweb@2.0.0-alpha.4/dist/rrweb.min.js";
-var MAX_RECORDING_MS=600000,MAX_RRWEB_EVENTS=30000,MAX_INTERACTIONS=5000,MAX_CURSOR_POINTS=10000,recStopped=false;
-var stored=null;try{var raw=sessionStorage.getItem(SK);if(raw)stored=JSON.parse(raw);}catch(ex){}
-var meta=stored?stored.m||null:null,rrwebEvents=stored?stored.r||[]:[],rrwebStarted=false,startTime=stored?stored.st||Date.now():Date.now();
-var interactions=stored?stored.i||[]:[],cursorPath=stored?stored.c||[]:[],lastCursorSample=0,lastScrollSample=0;
-var pageHeight=document.documentElement.scrollHeight;
-var viewport={width:window.innerWidth,height:window.innerHeight};
-function isCapped(){if(recStopped)return true;if(Date.now()-startTime>=MAX_RECORDING_MS){recStopped=true;return true;}return false;}
-function persist(){try{var d=JSON.stringify({r:rrwebEvents,i:interactions,c:cursorPath,m:meta,st:startTime});sessionStorage.setItem(SK,d);}catch(ex){rrwebEvents=rrwebEvents.slice(Math.floor(rrwebEvents.length/2));try{sessionStorage.setItem(SK,JSON.stringify({r:rrwebEvents,i:interactions,c:cursorPath,m:meta,st:startTime}));}catch(ex2){}}}
-setInterval(persist,5000);
-window.addEventListener("resize",function(){viewport={width:window.innerWidth,height:window.innerHeight};pageHeight=document.documentElement.scrollHeight;});
-document.addEventListener("click",function(e){if(isCapped()||interactions.length>=MAX_INTERACTIONS)return;var el=e.target;var tag=el.tagName?el.tagName.toLowerCase():"";var text=(el.textContent||"").trim().substring(0,80);var classes=el.className&&typeof el.className==="string"?el.className.substring(0,120):"";interactions.push({type:"click",t:Date.now()-startTime,x:Math.round(e.clientX),y:Math.round(e.clientY),element:{tag:tag,text:text,classes:classes}});},true);
-window.addEventListener("scroll",function(){if(isCapped()||interactions.length>=MAX_INTERACTIONS)return;var now=Date.now();if(now-lastScrollSample<200)return;lastScrollSample=now;var scrollY=Math.round(window.scrollY||window.pageYOffset||0);var depthPct=pageHeight>viewport.height?Math.min(100,Math.round(((scrollY+viewport.height)/pageHeight)*100)):100;interactions.push({type:"scroll",t:now-startTime,y:scrollY,depth_pct:depthPct});},{passive:true});
-document.addEventListener("mousemove",function(e){if(isCapped()||cursorPath.length>=MAX_CURSOR_POINTS)return;var now=Date.now();if(now-lastCursorSample<250)return;lastCursorSample=now;cursorPath.push([Math.round(e.clientX),Math.round(e.clientY),now-startTime]);},{passive:true});
-document.addEventListener("keydown",function(e){if(isCapped()||interactions.length>=MAX_INTERACTIONS)return;if(e.target&&(e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA"))return;interactions.push({type:"keydown",t:Date.now()-startTime,key:e.key});},true);
-function buildAnalytics(){if(!meta)return null;var ph=document.documentElement.scrollHeight;var maxScroll=0,clickElements={},firstClick=null,firstScroll=null,totalDistance=0;for(var i=0;i<interactions.length;i++){var ev=interactions[i];if(ev.type==="scroll"){if(ev.depth_pct>maxScroll)maxScroll=ev.depth_pct;if(!firstScroll)firstScroll=ev.t;}if(ev.type==="click"){if(!firstClick)firstClick=ev.t;var key=ev.element.tag+":"+ev.element.text.substring(0,30);clickElements[key]=true;}}for(var j=1;j<cursorPath.length;j++){var dx=cursorPath[j][0]-cursorPath[j-1][0];var dy=cursorPath[j][1]-cursorPath[j-1][1];totalDistance+=Math.sqrt(dx*dx+dy*dy);}var duration=Date.now()-startTime;var clickHeatmap=[];for(var k=0;k<interactions.length;k++){if(interactions[k].type==="click")clickHeatmap.push([interactions[k].x,interactions[k].y]);}return{generation_id:meta.generationId,tournament_id:meta.tournamentId,started_at:new Date(startTime).toISOString(),ended_at:new Date().toISOString(),duration_ms:duration,viewport:viewport,page_height:ph,interactions:interactions,cursor_path:cursorPath,click_heatmap:clickHeatmap,summary:{total_clicks:clickHeatmap.length,total_scrolls:interactions.filter(function(e){return e.type==="scroll";}).length,max_scroll_depth_pct:maxScroll,unique_elements_clicked:Object.keys(clickElements).length,time_to_first_click_ms:firstClick,time_to_first_scroll_ms:firstScroll,cursor_distance_px:Math.round(totalDistance),active_time_ms:duration}};}
-function loadRrweb(){if(rrwebStarted)return;rrwebStarted=true;var s=document.createElement("script");s.src=RRWEB_CDN;s.onload=function(){var rec=(window.rrweb&&window.rrweb.record)||window.rrwebRecord;if(!rec)return;rec({emit:function(event){if(rrwebEvents.length>=MAX_RRWEB_EVENTS||isCapped())return;rrwebEvents.push(event);}});};s.onerror=function(){};document.head.appendChild(s);}
-window.addEventListener("message",function(e){if(!e.data||typeof e.data.type!=="string")return;if(e.data.type==="arena:init"){if(!meta)startTime=Date.now();meta={generationId:e.data.generationId||e.data.modelId,tournamentId:e.data.tournamentId};persist();loadRrweb();if(e.source)e.source.postMessage({type:"arena:init-ack",generationId:meta.generationId},"*");}if(e.data.type==="arena:flush"){var resp={type:"arena:recording-data",generationId:meta?meta.generationId:null,rrwebEvents:rrwebEvents,analytics:buildAnalytics()};try{sessionStorage.removeItem(SK);}catch(ex){}if(e.source)e.source.postMessage(resp,"*");}});
-loadRrweb();
-})();</script>
-  <script data-arena-views="true">(function(){var isTop=false;try{isTop=window.self===window.top;}catch(e){}if(!isTop)return;window.__ARENA_META={generationId:"claude-opus-5-5",tournamentId:"965a27b2-47e4-4ad1-9a6f-4d85945b9418"};var payload={tournamentId:"965a27b2-47e4-4ad1-9a6f-4d85945b9418",modelId:"claude-opus-5-5"};try{var r=document.referrer;if(r){var u=new URL(r);payload.referrerDomain=u.hostname;}}catch(e){}try{var vid=null;try{vid=localStorage.getItem('arena_vid');}catch(e){}if(!vid){vid=typeof crypto!=="undefined"&&crypto.randomUUID?crypto.randomUUID():(Date.now().toString(36)+Math.random().toString(36).slice(2)).slice(0,32);try{localStorage.setItem('arena_vid',vid);}catch(e){}}if(vid)payload.viewerId=vid;}catch(e){}try{fetch("https://www.designarena.ai/api/agon/page-views",{"method":"POST","headers":{"Content-Type":"application/json"},"body":JSON.stringify(payload),"keepalive":true});}catch(e){}})();</script>
-</head>
+      try {
+        var s = localStorage.getItem('dk-theme');
+        var t = s || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();</script>
+  </head>
   <body>
-    <noscript>Dhruv Kolhe — Computer Science portfolio. Please enable JavaScript for the full experience.</noscript>
+    <noscript>
+      <main>
+        <h1>Dhruv Kolhe — Computer Science Portfolio</h1>
+        <p>B.Tech Computer Science Engineering student (expected 2027) at <strong>Parul University</strong></p>
+
+        <section>
+          <h2>Skills</h2>
+          <ul>
+            <li><strong>Languages:</strong> Python, TypeScript, JavaScript, SQL, C/C++, Java, HTML &amp; CSS</li>
+            <li><strong>Frontend:</strong> React, Svelte/SvelteKit, Vite, Tailwind CSS, Framer Motion, Three.js</li>
+            <li><strong>Backend & Systems:</strong> Node.js &amp; Express, FastAPI, PostgreSQL, MongoDB, Redis, WebSockets</li>
+            <li><strong>ML &amp; AI:</strong> RAG pipelines, LLM APIs (Gemini, Groq, NIM)</li>
+            <li><strong>Tools &amp; Ops:</strong> Git, Docker, Linux, Prometheus &amp; Grafana, Vitest, Jest, Playwright, Figma, Postman</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Featured Projects</h2>
+          <ul>
+            <li><a href="/work/predictiq" rel="noopener">PredictIQ</a> — ML platform for customer purchase prediction with React analytics console</li>
+            <li><a href="/work/termsight" rel="noopener">TermSight</a> — AI-assisted contract auditor with risk identification</li>
+            <li><a href="/work/medishare" rel="noopener">MediShare</a> — Verifiable credentials for tamper-proof prescriptions</li>
+            <li><a href="/work/wicket-and-willow" rel="noopener">Wicket &amp; Willow</a> — Browser-based 3D cricket simulation</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <ul>
+            <li>Email: <a href="mailto:davpatal@gmail.com">davpatal@gmail.com</a></li>
+            <li>GitHub: <a href="https://github.com/dhruvmkolhe" rel="noopener">github.com/dhruvmkolhe</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/dhruv-kolhe-409706303/" rel="noopener">linkedin.com/in/dhruv-kolhe-409706303/</a></li>
+            <li>X (Twitter): <a href="https://x.com/DhruvKolhe" rel="noopener">@DhruvKolhe</a></li>
+          </ul>
+        </section>
+      </main>
+    </noscript>
+
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

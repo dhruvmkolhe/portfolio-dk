@@ -1,0 +1,12 @@
+# Robots.txt for Dhruv Kolhe Portfolio
+# https://portfolio-dk.davpatal.workers.dev
+
+User-agent: *
+Allow: /
+Disallow: /dist/
+
+# Search Engine Sitemaps
+Sitemap: https://portfolio-dk.davpatal.workers.dev/sitemap.xml
+
+# LLM Crawler Guidance
+# https://portfolio-dk.davpatal.workers.dev/llms.txt

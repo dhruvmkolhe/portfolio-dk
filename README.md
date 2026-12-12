@@ -1,75 +1,73 @@
-# Dhruv Kolhe — Design Portfolio
+# React + TypeScript + Vite
 
-A interactive portfolio website built with **React 19**, **TypeScript**, **Vite 7**, and **Tailwind CSS v4**. Showcases machine-learning platforms, AI contract auditors, ERP/CRM systems, healthcare credentials, and browser-based games.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Tech Stack
+Currently, two official plugins are available:
 
-- **React 19** + **TypeScript** + **Vite 7**
-- **Tailwind CSS v4** with custom theming (light/dark with view transitions)
-- **GSAP** for scroll-based animations and timelines
-- **Framer Motion** for entrance animations
-- **Lenis** for smooth locomotive scroll
-- **React Router DOM** for navigation
-- **Lucide React** for icons
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Features
+## React Compiler
 
-- 🌓 **Dark/Light theme** with system preference respect and view-transition animations
-- 📜 **Smooth scrolling** with Lenis and GSAP ScrollTrigger
-- 🎬 **Cinematic preloader** with image loading and counter
-- 🖱️ **Custom cursor** that morphs for links and labeled elements
-- 🧭 **Sticky chapter rail** for section navigation
-- 📦 **Project case studies** with modular sections (Overview, Challenge, Approach, Results, Gallery)
-- ♿ **Accessibility-focused** with skip links, ARIA labels, and reduced-motion support
-- 🎨 **Split-text animation** component for headline effects
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Project Structure
+## Expanding the ESLint configuration
 
-```
-src/
-├── App.tsx           # Root component with routing
-├── main.tsx          # Entry point
-├── index.css         # Tailwind + custom theming
-├── components/       # Reusable UI components
-│   ├── Cursor.tsx            # Custom pointer cursor
-│   ├── Preloader.tsx         # Loading screen
-│   ├── Nav.tsx               # Navigation with theme toggle
-│   ├── ThemeToggle.tsx       # Light/dark switch
-│   ├── TransitionProvider.tsx# View transition wrapper
-│   ├── ChapterRail.tsx       # Sticky section navigation
-│   ├── Magnetic.tsx          # Magnetic hover effect
-│   └── Split.tsx             # Split-text headline
-├── pages/
-│   ├── Home.tsx              # Full portfolio homepage
-│   └── CaseStudy.tsx         # Dynamic project case study
-├── sections/           # Page sections (Hero, About, Work, etc.)
-├── lib/
-│   ├── data.ts               # Project data and SOCIALS constants
-│   ├── motion.ts             # GSAP/Framer Motion helpers
-│   ├── scroll.ts             # Smooth scroll utilities
-│   ├── theme.ts              # Theme management with view transitions
-│   └── useActiveSection.ts   # Active section tracking
-└── assets/                 # Static assets
+If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+
+```js
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
+
+      // Remove tseslint.configs.recommended and replace with this
+      tseslint.configs.recommendedTypeChecked,
+      // Alternatively, use this for stricter rules
+      tseslint.configs.strictTypeChecked,
+      // Optionally, add this for stylistic rules
+      tseslint.configs.stylisticTypeChecked,
+
+      // Other configs...
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
 ```
 
-## Available Scripts
+You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
-| Script | Description |
-|--------|-------------|
-| `dev` | Start development server with HMR |
-| `build` | Type-check and build for production |
-| `lint | Run ESLint |
-| `preview` | Preview production build locally |
+```js
+// eslint.config.js
+import reactX from 'eslint-plugin-react-x'
+import reactDom from 'eslint-plugin-react-dom'
 
-## Adding a New Project
-
-1. Add a new object to the `PROJECTS` array in `src/lib/data.ts`
-2. Follow the existing `Project` type structure
-3. Include images in `src/assets/shots/` referenced by the `src` path
-4. Add a case study route in `src/App.tsx` if needed
-
-## Customization
-
-- **Theme colors** — Edit CSS variables in `src/index.css`
-- **Color scheme** — Toggle between light/dark via the nav or system preference
-- **Animations** — Controlled via GSAP timelines; disable with `prefers-reduced-motion`
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
+      // Enable lint rules for React
+      reactX.configs['recommended-typescript'],
+      // Enable lint rules for React DOM
+      reactDom.configs.recommended,
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
+```
