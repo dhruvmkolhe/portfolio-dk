@@ -1,31 +1,152 @@
-# Dhruv Kolhe — Developer Portfolio
+# Dhruv Kolhe — Designing What's Next
 
-> Personal portfolio and developer profile of Dhruv Kolhe, a Computer Science undergraduate and software engineer specializing in modern web development, intuitive UX, and clean code.
+> Dhruv Kolhe is a final-year B.Tech Computer Science Engineering student (class of 2027) at Parul University, Vadodara, Gujarat, India. He builds machine-learning systems, AI tools, full-stack products and considered digital experiences — "a student of systems & sensibility", curious about how things work and particular about how they feel.
 
-## Core Profile
+## Profile
+
 - Name: Dhruv Kolhe
-- Role: Computer Science Student & Software Engineer
-- University: Parul University (PU), Gujarat, India
-- Degree: Bachelor of Technology (B.Tech) in Computer Science & Engineering
+- Location: Vadodara, Gujarat, India (22.3072° N, 73.1812° E)
+- Education: Bachelor of Technology (B.Tech) in Computer Science Engineering, Parul University — final year, graduating 2027
+- Focus: Full-stack development, machine-learning systems, AI tools, product thinking, UI/UX, and IT support
 - Email: davpatal@gmail.com
-- Portfolio Website: https://portfolio-dk.davpatal.workers.dev/
-- GitHub: https://github.com/dhruvmkolhe
-- LinkedIn: https://www.linkedin.com/in/dhruv-kolhe-409706303/
-- X / Twitter: https://x.com/DhruvKolhe
-- Letterboxd: https://letterboxd.com/cinepunmaster/
-- Serializd: https://www.serializd.com/user/cinepunmaster
+- Portfolio: https://portfolio-dk.davpatal.workers.dev/
 
-## Technical Stack & Competencies
-- Programming Languages: TypeScript, JavaScript, Python, C++, SQL, HTML5, CSS3
-- Frontend Development: React, Svelte, Vite, Tailwind CSS, Motion (Framer Motion), Responsive Design
-- Backend & Data: Node.js, Express.js, FastAPI, PostgreSQL, MongoDB, RESTful APIs
-- Tooling & Infrastructure: Docker, Linux, Git, GitHub, Vite, Postman, Figma
+## Links
 
-## Featured Projects
-- ProjectHub: A community-driven platform where developers showcase projects, receive structured feedback, and build public portfolios. Built with SvelteKit & Three.js. (https://github.com/dhruvmkolhe/project-hub)
-- CodeX: A browser-based collaborative coding workspace combining live editing, AI assistance, and multi-language execution. Built with React, TypeScript & WebSockets. (https://github.com/dhruvmkolhe/codex-ide)
-- LinkForge: A high-scale URL management and analytics platform featuring intelligent routing, access controls, and low-latency redirection. (https://github.com/dhruvmkolhe/common)
+- [Portfolio](https://portfolio-dk.davpatal.workers.dev/): Projects, experience, skills and education
+- [GitHub](https://github.com/dhruvmkolhe): Source code — 50+ public repositories
+- [LinkedIn](https://www.linkedin.com/in/dhruv-kolhe-409706303/): Professional profile
+- [X / Twitter](https://x.com/DhruvKolhe): Social profile (@DhruvKolhe)
+- [Letterboxd](https://letterboxd.com/cinepunmaster/): Film (personal)
+- [Serializd](https://www.serializd.com/user/cinepunmaster/): TV and anime tracking (personal)
 
-## Contact & Collaboration
-- Open to software engineering internships, junior developer roles, and open-source contributions.
-- Email: davpatal@gmail.com
+## About
+
+Dhruv likes to create, experiment and figure out how things work. He enjoys building useful products, exploring AI-powered tools, solving practical problems and creating interfaces that feel as good as they function — from the first rough concept to the smallest details of the final experience. Always interested in technology, good design, and a better way to do something.
+
+Off-screen: anime, Formula 1, cricket, films and music.
+
+## Education
+
+- Degree: Bachelor of Technology — Computer Science Engineering
+- Institution: Parul University, Vadodara, Gujarat, India
+- Status: Final year, graduating 2027
+- Capstone: PredictIQ — customer behavioural segmentation and purchase prediction (see Selected Work)
+- Focus areas: Machine learning, full-stack systems, interface design
+- Before: Diploma — final-year project archived on GitHub
+
+## Experience
+
+- PredictIQ capstone — Frontend developer (2026–27): Built the React analytics console for an end-to-end ML platform: segments, model comparison, predictions, the live WebSocket feed, drift monitoring and the AI assistant.
+- Lab Tech Intern — Parul University, Vadodara, on-site (Dec 2025 – Mar 2026, 4 months): Windows OS and software deployment, hardware and software troubleshooting, computer lab setup and maintenance across multiple university labs.
+- Software Engineer Intern — Parul University, Vadodara, on-site (Jun 2025 – Oct 2025, 5 months): UI/UX design and front-end prototyping — explored interface directions with Google Stitch AI, built working Svelte prototypes, used Gemini AI and prompt engineering, and manually tested builds before hand-off.
+- PU DAO Club Member — PU DAO, Vadodara, on-site (Dec 2024 – Mar 2025, 4 months): Social media and promotions; designed posters, event creatives and promotional content.
+- Independent builder & open source (ongoing): 50+ public repositories — an AI contract auditor, ERP and CRM systems, digitally signed prescriptions, a browser-based IDE, a CHIP-8 JIT written in C, and a long tail of interface experiments.
+
+## Skills
+
+- Languages: Python, TypeScript, JavaScript, SQL, C / C++, Java, HTML & CSS
+- Interface: React, Svelte / SvelteKit, Vite, Tailwind CSS, Framer Motion, Three.js
+- Systems & Data: Node.js & Express, FastAPI, PostgreSQL, MongoDB, Redis, WebSockets
+- ML & AI: Machine learning (scikit-learn, XGBoost, LightGBM, SHAP), RAG pipelines, LLM APIs (Gemini, Groq, NVIDIA NIM)
+- Tools & Ops: Git & GitHub, Docker (Compose), Linux, Prometheus & Grafana, Vitest, Jest, Playwright, Figma, Postman
+- Security & data integrity (project work): Ed25519 signatures, RFC 8785 canonicalisation, W3C Verifiable Credentials, JWT + RBAC, Prisma, SQLite
+
+## Selected Work
+
+### PredictIQ (2026–27) — Machine-learning platform, B.Tech capstone
+
+Behavioural segmentation and ensemble learning for customer purchase prediction on the UCI Online Retail dataset, with drift detection, SHAP explainability and a live analytics console. Best CV ROC-AUC 0.763 (Random Forest); nine behavioural features beyond RFM; five classifiers including a stacking ensemble; WebSocket predictions streamed at 5/second.
+
+- Case study: https://portfolio-dk.davpatal.workers.dev/work/predictiq
+- Live: https://finalyearproject-blush-seven.vercel.app
+- Repo: https://github.com/dhruvmkolhe/finalyearproject
+- Role: Frontend developer — React analytics console
+- Tech: Python, scikit-learn, XGBoost, LightGBM, SHAP, FastAPI, React, PostgreSQL, Redis, Docker, Prometheus, Grafana
+
+### TermSight (2025–26) — AI contract auditor
+
+"You clicked accept. We read it for you." Plain-language audits of Terms of Service, EULAs, privacy policies and freelance agreements: a weighted 0–100 fairness score (A–F grades), sentence-window RAG (±2 neighbours), side-by-side contract comparison, redline counter-clauses and deadline extraction. Privacy-first — a client-side shield redacts personal data before anything leaves the browser, and zero documents are stored. Interface and reasoning in 8 languages, with a deterministic heuristic fallback when no LLM key is present.
+
+- Case study: https://portfolio-dk.davpatal.workers.dev/work/termsight
+- Live: https://termsight-gamma.vercel.app/
+- Repo: https://github.com/dhruvmkolhe/termsight
+- Role: Designer & full-stack developer (open-source product)
+- Tech: React 19, TypeScript, Vite, Tailwind CSS v4, Node.js serverless, RAG, Gemini, Groq, NVIDIA NIM, Vitest, Playwright
+
+### ProjectHub (2025–26) — Community platform for peer review
+
+A platform where developers showcase projects, receive structured peer feedback (scored on functionality, UI/UX and code quality) and build a public portfolio that goes beyond a list of repositories.
+
+- Case study: https://portfolio-dk.davpatal.workers.dev/work/projecthub
+- Live: https://project-hub-pearl-omega.vercel.app/
+- Repo: https://github.com/dhruvmkolhe/project-hub
+- Role: Designer & full-stack developer (open-source product)
+- Tech: Svelte 5, SvelteKit (SSR), MongoDB (native driver, no ORM), Three.js, Zod, BcryptJS
+
+### Mini Ops ERP (2025–26) — Full-stack ERP
+
+A transactional ERP for inventory, work orders, internal transfers and customer orders, with ACID-safe stock tracking (physical vs reserved quantities), automated shortage detection, role-based workflows (admin, operations, sales, customer) and an OpenAPI 3.0-documented REST API.
+
+- Case study: https://portfolio-dk.davpatal.workers.dev/work/mini-ops-erp
+- Live: https://mini-ops-erp-ruby.vercel.app/
+- Repo: https://github.com/dhruvmkolhe/Mini-ops-ERP
+- Role: Full-stack developer
+- Tech: React, TypeScript, Node.js, Express, PostgreSQL, Jest, Supertest, Tailwind CSS
+
+### MediShare (2025–26) — Verifiable prescription credentials
+
+Replaces paper prescriptions with digitally signed, QR-verifiable medical credentials (W3C Verifiable Credentials) that pharmacists validate instantly — preventing forgery, tampering and double-dispensing. Ed25519 signatures over RFC 8785-canonicalised JSON, a cryptographically chained audit ledger, and Merkle-tree selective disclosure. 106/106 Vitest tests and 52/52 security attack tests passing.
+
+- Case study: https://portfolio-dk.davpatal.workers.dev/work/medishare
+- Live: https://medishare-beta-vb1c.vercel.app/
+- Repo: https://github.com/dhruvmkolhe/medishare-beta
+- Role: Full-stack & security engineering (academic prototype)
+- Tech: React 19, TypeScript, Node.js, MongoDB, Ed25519, RFC 8785, W3C VC, HL7 FHIR R4 alignment
+
+### LinkForge (2025) — URL management platform
+
+A scalable URL shortener with analytics, caching and security controls: Redis-cached redirects in under 10ms with automatic PostgreSQL fallback, click telemetry (device, referrer, GeoIP), password gates, anti-phishing / anti-SSRF scanning, custom aliases, QR codes and bulk CSV shortening with live progress.
+
+- Case study: https://portfolio-dk.davpatal.workers.dev/work/linkforge
+- Live: https://url-short-mocha-nine.vercel.app/
+- Repo: https://github.com/dhruvmkolhe/url-short
+- Role: Full-stack developer
+- Tech: React, Vite, Node.js, Express, PostgreSQL, Redis, Prisma, Docker
+
+### Wicket & Willow (2026) — 3D cricket simulation
+
+A browser-based 3D cricket simulation: Three.js stadium engine with five camera angles, ball physics with swing and spin bowling, shot timing and footwork, dynamic weather, animated crowds, 10 game modes (Super Over to Test), 4 stadiums, 8 teams with a squad manager, and an automatic 2D Canvas fallback when WebGL is unavailable.
+
+- Case study: https://portfolio-dk.davpatal.workers.dev/work/wicket-and-willow
+- Live: https://buggy-cricket-browser.vercel.app
+- Repo: https://github.com/dhruvmkolhe/buggy-cricket-browser
+- Role: Game & interface developer
+- Tech: React 19, Three.js, TypeScript, Tailwind CSS, Web Audio API, Express, Vite
+
+### DistroERP (2026) — Wholesale ERP & CRM
+
+A full-stack ERP and CRM for wholesale and distribution businesses: customer CRM with leads and follow-ups, inventory with IN/OUT stock-movement logs and minimum-stock alerts, and sales challans with a draft-to-confirmed lifecycle that locks pricing and adjusts inventory. Four roles (admin, sales, warehouse, accounts) behind JWT + RBAC across six REST route groups.
+
+- Case study: https://portfolio-dk.davpatal.workers.dev/work/distro-erp-crm
+- Live: https://erp-crm-drab.vercel.app
+- Repo: https://github.com/dhruvmkolhe/ERP-CRM
+- Role: Full-stack developer
+- Tech: React, TypeScript, Node.js, Express, SQLite, JWT, Tailwind CSS
+
+## Other notable work
+
+- CodeX: A browser-based collaborative coding workspace combining live editing, AI assistance and multi-language execution. Built with React, TypeScript & WebSockets. Repo: https://github.com/dhruvmkolhe/codex-ide
+- CHIP-8 JIT in C: A just-in-time compiled CHIP-8 emulator written in C — see https://github.com/dhruvmkolhe for this and 50+ other public repositories.
+
+## This website
+
+- Portfolio: https://portfolio-dk.davpatal.workers.dev/ — sections: Hero, About, Work, Experience, Skills, Education, Contact; case studies at /work/<slug> for each project above
+- Sitemap: https://portfolio-dk.davpatal.workers.dev/sitemap.xml
+- Robots: https://portfolio-dk.davpatal.workers.dev/robots.txt
+- LLMS file: https://portfolio-dk.davpatal.workers.dev/llms.txt (this file)
+- Built with: React, TypeScript, Vite, Tailwind CSS, Framer Motion, GSAP — source: https://github.com/dhruvmkolhe/anime-style-portfolio
+
+## Contact & collaboration
+
+Open to software engineering internships, graduate roles, collaborations and open-source contributions — and happy to talk about design-minded engineering. Email davpatal@gmail.com or connect on LinkedIn or GitHub (links above).
