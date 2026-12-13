@@ -212,6 +212,15 @@ html.theme-fade * {
 .scroll-line {
   animation: scroll-line 2.6s var(--ease-cine) infinite;
 }
+/* Skills marquee: pure CSS so it rolls independently of JS motion settings.
+   Track content is duplicated in markup, so -50% loops seamlessly. */
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+.mq-track {
+  animation: marquee 32s linear infinite;
+  will-change: transform;
+}
 
 .skip-link {
   position: fixed;

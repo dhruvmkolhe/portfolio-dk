@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { gsap, ScrollTrigger, useGSAP, useReveal, prefersReducedMotion } from '../lib/motion'
+import { useReveal } from '../lib/motion'
 import { SKILLS } from '../lib/data'
 import ChapterLabel from '../components/ChapterLabel'
 import Split from '../components/Split'
@@ -13,24 +13,7 @@ export default function Skills() {
   const [cat, setCat] = useState(0)
   useReveal(root)
 
-  // Marquee that breathes with scroll velocity
-  useGSAP(
-    () => {
-      if (prefersReducedMotion()) return
-      const loop = gsap.to('.mq-track', { xPercent: -50, duration: 60, ease: 'none', repeat: -1 })
-      ScrollTrigger.create({
-        trigger: root.current,
-        start: 'top bottom',
-        end: 'bottom top',
-        onUpdate: (self) => {
-          const v = gsap.utils.clamp(-6, 6, self.getVelocity() / 300)
-          gsap.to(loop, { timeScale: v === 0 ? 1 : 1 + Math.abs(v), duration: 0.2, overwrite: true })
-          gsap.to(loop, { timeScale: 1, duration: 1.4, delay: 0.25, ease: 'power3.out' })
-        },
-      })
-    },
-    { scope: root },
-  )
+  // Marquee rolls via the .mq-track CSS animation in index.css.
 
   const c = SKILLS[cat]
 
