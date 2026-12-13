@@ -182,14 +182,6 @@ export default function Hero() {
                   <span className="mask-inner text-paper/60">Class of 2027</span>
                 </span>
               </div>
-              <div className="hero-label text-right">
-                <span className="mask">
-                  <span className="mask-inner tabular-nums">22.3072° N</span>
-                </span>
-                <span className="mask">
-                  <span className="mask-inner tabular-nums text-paper/60">73.1812° E</span>
-                </span>
-              </div>
             </div>
           </div>
 
