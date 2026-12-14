@@ -91,8 +91,8 @@ export default function Cursor() {
   if (!enabled) return null
   return (
     <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-[250]">
-      <div ref={ring} className="fixed left-0 top-0 h-9 w-9 rounded-full border border-white mix-blend-difference" />
-      <div ref={dot} className="fixed left-0 top-0 h-1.5 w-1.5 rounded-full bg-white mix-blend-difference" />
+      <div ref={ring} className="fixed left-0 top-0 h-9 w-9 rounded-full border border-fg/80" />
+      <div ref={dot} className="fixed left-0 top-0 h-1.5 w-1.5 rounded-full bg-fg" />
       <div
         ref={bubble}
         className="fixed left-0 top-0 flex h-24 w-24 scale-0 items-center justify-center rounded-full bg-accent text-center font-display text-[11px] font-medium uppercase leading-tight tracking-[0.14em] text-paper"
